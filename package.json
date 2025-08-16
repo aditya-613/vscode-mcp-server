@@ -1,0 +1,51 @@
+{
+  "name": "vs-code-mcp-server",
+  "version": "1.0.0",
+  "description": "Comprehensive Model Context Protocol server providing 26 specialized tools for VS Code integration, file operations, command execution, and project analysis",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "start-simple": "node dist/simple-server.js",
+    "start-working": "node dist/working-server.js",
+    "start-enhanced": "node dist/enhanced-server.js",
+    "dev": "tsc && node dist/index.js",
+    "dev-simple": "tsc && node dist/simple-server.js",
+    "dev-working": "tsc && node dist/working-server.js",
+    "dev-enhanced": "tsc && node dist/enhanced-server.js",
+    "watch": "tsc --watch",
+    "test": "node tests/test-mcp-server.mjs",
+    "setup": "npm install && npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "vscode",
+    "ai",
+    "claude",
+    "file-operations",
+    "command-execution",
+    "project-analysis",
+    "development-tools"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.4.0",
+    "chokidar": "^3.5.3",
+    "fs-extra": "^11.2.0",
+    "glob": "^10.3.10",
+    "tree-kill": "^1.2.2"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^20.10.0",
+    "@types/vscode": "^1.102.0",
+    "typescript": "^5.3.0",
+    "vscode": "^1.1.37"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
