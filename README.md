@@ -1,6 +1,6 @@
 # VS Code MCP Server
 
-A comprehensive Model Context Protocol (MCP) server designed to provide AI assistants with powerful VS Code integration capabilities, offering 26 specialized tools for file operations, command execution, project analysis, and development workflow automation.
+A comprehensive Model Context Protocol (MCP) server designed to provide AI assistants with powerful VS Code integration capabilities, offering 29 specialized tools for file operations, command execution, project analysis, and development workflow automation.
 
 ## 🚀 Features
 

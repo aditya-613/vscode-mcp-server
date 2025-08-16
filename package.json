@@ -1,7 +1,7 @@
 {
   "name": "vs-code-mcp-server",
   "version": "1.0.0",
-  "description": "Comprehensive Model Context Protocol server providing 26 specialized tools for VS Code integration, file operations, command execution, and project analysis",
+  "description": "Comprehensive Model Context Protocol server providing 29 specialized tools for VS Code integration, file operations, command execution, and project analysis",
   "main": "dist/index.js",
   "type": "module",
   "scripts": {
